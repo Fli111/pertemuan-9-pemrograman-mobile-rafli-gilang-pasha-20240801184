@@ -16,4 +16,4 @@ For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
 
-Link pertemuan 9: https://pertemuan-9-pemrograman-mobil-rafli.vercel.app/
+Link pertemuan 9: https://pertemuan-9-pemrograman-mobile-rafl.vercel.app/
